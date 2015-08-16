@@ -5,3 +5,5 @@ In this GitHub project, you'll find the material and source code for running our
 * [Annotated material](https://github.com/dkmfbk/biographies/tree/master/material) such as training/dev/test sets of pages, training data for [CRFsuite](www.chokkan.org/software/crfsuite/), the results of the classification and the annotation agreement.
 
 To compile the source code of the project, just clone it with `git` and run `mvn package` from the shell.
+
+This software is released under the GPLv3 license.
